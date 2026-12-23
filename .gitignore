@@ -1,0 +1,11 @@
+/.idea
+**/.env
+**/node_modules/
+**/target/
+*.log
+*.bak
+*.iml
+*.pem
+*.key
+.env.*
+!.env.example

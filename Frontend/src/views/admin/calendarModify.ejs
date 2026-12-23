@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+
+
+
+
+<head>
+
+  <title>Cập nhật lịch khởi hành · 3TV Tour</title>
+
+  <%- include('../partials/head') %>
+
+    
+
+    
+
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/admin.css">
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script></head>
+
+
+
+
+<body class="staff" data-mode="sea" data-screen="calendarModify">
+
+  <div class="tour-crud">
+
+    <%- include('./menuBar.ejs') %>
+
+      <div class="tour__admin--add-form" id="addTourForm">
+
+        <h1>Cập nhật lịch khởi hành</h1>
+
+        <form class="crudFrom">
+
+          <div class="lable_input">
+
+            <label class="from_lable" for="calendarId">Mã lịch:</label>
+
+            <input type="text" class="tour_input" id="calendarId" name="calendarId" readonly>
+
+          </div>
+
+          <div class="lable_input">
+
+            <label class="from_lable" for="dateStart">Ngày Khởi Hành:</label>
+
+            <input type="date" class="tour_input" id="dateStart" name="dateStart" required>
+
+        </div> 
+
+          <div class="lable_input">
+
+            <label class="from_lable" for="slot">Số chỗ:</label>
+
+            <input type="number" class="tour_input" id="slot" name="slot" min="1" required>
+
+          </div>
+
+          <div class="form-button">
+
+            <button class="form-button-cancel" type="button" id="cancelAddTour">Hủy</button>
+
+            <button class="form-button-submit" type="submit">Lưu</button>
+
+          </div>
+
+        </form>
+
+      </div>
+
+      <%- include('../partials/baseScript')%>
+
+  </div>
+
+  
+
+  <script src="/js/calendarModify.js"></script>
+
+<script src="/js/logout.js"></script></body>
+
+
+
+
+</html>
+

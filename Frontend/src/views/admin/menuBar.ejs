@@ -1,0 +1,61 @@
+<div id="nav-bar">
+  <div id="nav-header">
+    <a href="/dashboard"><%- include("../partials/brand") %></a>
+  </div>
+  <div id="nav-content">
+    <div class="nav-button nav__link" data-link="/dashboard">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 20V10h4v10zm7 0V4h4v16zm7 0V8h4v12z"/></svg><span style="pointer-events: none">Tổng quan</span>
+    </div>
+    <div class="nav-button nav__link" data-link="/customer">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 20v-2a6 6 0 0112 0v2M9 3a4 4 0 100 8 4 4 0 100-8M16 5a3 3 0 010 6m1 2q5 0 5 7"/></svg><span style="pointer-events: none">Người dùng</span>
+    </div>
+    <div class="nav-button nav__link" data-link="/voucher">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 5h20v5a2 2 0 000 4v5H2v-5a2 2 0 000-4zM15 6v2m0 3v2m0 3v2"/></svg><span style="pointer-events: none">Mã giảm giá</span>
+    </div>
+    <div class="nav-button nav__link" data-link="/tour">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></svg><span style="pointer-events: none">Quản lý tour</span>
+    </div>
+    <div class="nav-button nav__link" data-link="/admin-order">
+      <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M5 4h14v17H5zM9 2v4m6-4v4M8 10h8m-8 4h8m-8 4h5"/></svg><span style="pointer-events: none">Đơn đặt tour</span>
+    </div>
+    <!-- <div id="nav-content-highlight"></div> -->
+  </div>
+  <div id="nav-footer">
+    <style>
+      #nav-footer #nav-footer-title, #nav-footer .nav-button-logout {
+        display:flex;align-items:center;justify-content:center;box-sizing:border-box;
+        width:100%;min-height:44px;padding:10px 12px;border-radius:12px;
+        font-family:inherit;font-size:14px;font-weight:600;line-height:1.4;
+        cursor:pointer;transition:background-color .16s,border-color .16s;
+      }
+      #nav-footer #nav-footer-title {
+        gap:10px;text-decoration:none;color:#f3fbff;
+        background:rgba(35,151,238,.19);border:1px solid rgba(116,205,255,.44);
+      }
+      #nav-footer #nav-footer-title svg {flex:none;color:#9fe4ff}
+      #nav-footer #nav-footer-title .site-arrow {margin-left:auto}
+      #nav-footer #nav-footer-title:hover {background:rgba(35,151,238,.36);border-color:#82dbff}
+      #nav-footer .nav-button-logout:hover {background:rgba(255,255,255,.16)}
+      #nav-footer :is(#nav-footer-title,.nav-button-logout):focus-visible {outline:2px solid #9fe4ff;outline-offset:2px}
+      #nav-footer #nav-footer-heading {margin:0 0 10px}
+      @media(max-width:950px) {
+        #nav-footer {flex-wrap:wrap;gap:10px}
+        #nav-footer #nav-footer-heading,#nav-footer #nav-footer-content {flex:1 1 164px;margin:0}
+      }
+    </style>
+    <div id="nav-footer-heading">
+      <a id="nav-footer-title" href="/">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+          <circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/>
+        </svg>
+        <span>Xem website</span>
+        <svg class="site-arrow" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 19 19 5M6 5h13v13"/>
+        </svg>
+      </a>
+    </div>
+    <div id="nav-footer-content">
+      <button class="nav-button-logout icon__logout header__infor-item logout">Đăng xuất</button>
+    </div>
+  </div>
+</div>

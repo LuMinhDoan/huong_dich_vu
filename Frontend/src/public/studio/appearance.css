@@ -1,0 +1,50 @@
+.light-switch{flex:none;display:inline-grid;place-items:center;width:39px;height:39px;border:1px solid var(--edge);border-radius:50%;color:var(--navy);background:var(--surface,#fff);padding:0;cursor:pointer}
+.light-switch:hover{background:var(--ice)}
+#nav-footer .light-switch{display:flex;align-items:center;gap:10px;height:44px;padding:0 6px;margin-bottom:14px;background:transparent;border:0;font-size:15px;white-space:nowrap}
+#nav-footer .light-switch:hover{background:#ffffff14}
+#nav-footer .light-switch:focus-visible{outline:2px solid #6ad8ff}
+#nav-footer .light-switch svg{color:#a6eaff}
+#nav-footer .light-switch::after{content:"";margin-left:auto;width:34px;height:20px;border-radius:12px;background:radial-gradient(circle at 10px center,white 6px,transparent 7px) #647f97}
+#nav-footer .light-switch[aria-checked=true]::after{background:radial-gradient(circle at 24px center,#092139 6px,transparent 7px) #66dbff}
+#nav-header{gap:8px}
+.reghead .light-switch{margin-left:auto;margin-right:18px}
+body>.light-switch{position:fixed;right:20px;top:20px;z-index:20}
+.access .light-switch{padding:0;background:var(--surface,#fff);border:1px solid var(--edge);border-radius:50%}
+#header .light-switch{margin-left:auto}
+@media(max-width:950px){#nav-header .nav-toggle{margin-left:auto}#nav-footer{flex-wrap:wrap}#nav-footer .light-switch{flex-basis:100%;margin-bottom:8px}}
+@media(max-width:480px){#header .light-switch{width:32px;height:32px}#header .header__content{gap:5px}#header .header__logo-link{font-size:17px}#header .button__link{padding-inline:5px}body>.light-switch{top:12px;right:14px}}
+@media(max-width:355px){#header .header__logo-link svg{display:none}#header .header__content{width:100%}}
+:root{--surface:#fff;--faint:#ecf4fc;--good:#047966;--bad:#bf4059;--plot:#1677d6;--aqua:#0ba9a0}
+#profile-alert{margin:auto;padding:28px 24px 24px;width:min(400px,92vw);border-radius:20px;background:var(--surface);color:var(--navy);border:1px solid var(--edge);box-shadow:0 18px 60px #00162933;text-align:center}
+#profile-alert::backdrop{background:#031326a6}
+#profile-alert svg{display:block;box-sizing:border-box;width:62px;height:62px;padding:13px;margin:0 auto 16px;border-radius:50%;color:var(--good);background:color-mix(in srgb,currentColor 14%,var(--surface));stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;fill:none}
+#profile-alert[data-state=error] svg{color:var(--bad)}
+#profile-alert h2{margin:0;color:var(--navy);font:700 22px/1.35 "Segoe UI",sans-serif}
+#profile-alert p{margin:8px 0 20px;color:var(--muted);font:15px/1.5 "Segoe UI",sans-serif}
+#profile-alert button{background:var(--ocean);color:white;border:0;border-radius:11px;min-width:124px;padding:12px 20px;font:600 15px "Segoe UI",sans-serif}
+html[data-appearance=dark]{--surface:#12273b;--canvas:#091929;--faint:#19364e;--ice:#1a3c56;--navy:#ebf5ff;--muted:#acc4d8;--edge:#2a475f;--ocean:#1674ce;--good:#52dfbe;--bad:#ff96a5;--plot:#68b6ff;--aqua:#45cebf;--shadow:0 8px 25px #0001;background:var(--canvas)}
+html[data-appearance=dark] body{--ink:var(--navy);--paper:var(--canvas);--line:var(--edge);--soft:var(--muted);--mist:var(--ice);--accent:#70c1ff;--action:#116ccc;color:var(--navy);background:var(--canvas)}
+html[data-appearance=dark] :is(#header,.reghead,.container-left,.form-content,.searchbar,.searchbar ul,.header__infor-block,.tour-list__box-option,.customer-info,.tour-infor,.tour-infor-detail,.customerInfo__container,.thank-container,.border-shadow,.selection-detail,.tour-overview,.lost main,.order-detail-infor,.order-admin-table,.infor-tour,.infor-member,[class$="__admin--table"],[class$="__admin--report"],.overview-pendding,.crudFrom,.crud-voucher-form,.compact-row,.table-row,[class*="__admin--table--row"],.tabs-detail,.tour-list__item,.tour-filter__form,.tour-list__sort-box,.empty,.tour-list__item-type,.swal-modal){background:var(--surface)!important;border-color:var(--edge)!important;color:var(--navy)!important}
+html[data-appearance=dark] :is(.access,.staff,.guest) :is(input:not([type=radio]):not([type=checkbox]),select,textarea,.tour-filter__option:not(.active),.tour-filter__input-date,.tour-list__box-link,.header__infor-link,.action__button:not(.action__add):not(.action__remove):not(.action__delete),.form-button-cancel,.button-close,.pagination button:not(.active),.button--page button,.table-data-view){background:var(--faint)!important;color:var(--navy)!important;border-color:var(--edge)!important}
+html[data-appearance=dark] .guest .searchbar input[type=date]{background:none!important}
+html[data-appearance=dark] .guest .searchbar .formatted:not(:focus-within) input[type=date]{color:transparent!important}
+html[data-appearance=dark] :is(.searchbar h5,.guest .tour-list__item-col,.guest .tour-list__item-price span,.lb-content,.guest .tour-list__sort>span,.box__label){color:var(--muted)!important}
+html[data-appearance=dark] :is(.tour-list__sort-box-text,.tour-filter__box-text,.customer-bill__final-value span,.infor-step__item-title,.tour-list__item-heading,.tour-list__item-value,.overview-item,.tour-infor .text,.header__infor-customer-name,.swal-text,.swal-title){color:var(--navy)!important}
+html[data-appearance=dark] .guest :is(.tour-list__item-price,.pice p,.tour-infor .customer-bill__price,.customer-bill__final-value-bill,.customerInfo__title,.reset,.tour-list__box-link.active,.button__link:first-child){color:#79c9ff!important}
+html[data-appearance=dark] :is(.access a,.lost strong,.departure-day,.calendar-header button,.month-name,.member-box__button-left,.member-box__button-right,#monthList li.active){color:#8ed4ff}
+html[data-appearance=dark] .guest .departure-day[aria-pressed=true]{color:white}
+html[data-appearance=dark] :is(.access .auth-art,.guest .cover){background:#0e3151}
+html[data-appearance=dark] .auth-art{background:linear-gradient(#0e3151 34%,transparent 76%),url(bay.svg) 63% bottom/auto 64% no-repeat,#0e3151;background-blend-mode:normal,soft-light}
+html[data-appearance=dark] .guest .landscape{filter:brightness(.65) saturate(.88);background:linear-gradient(90deg,#164c7b,transparent 42%),url(bay.svg) center/cover no-repeat}
+html[data-appearance=dark] .staff :is([class$="__admin--table--header"],.table-header,.infor-tour-header,.infor-member-header,.compact-row:has(:checked),[class*="__admin--table--row"]:hover){background:var(--ice)!important}
+html[data-appearance=dark] .staff :is([class*="__admin--table--"],.table-data,.table-row,.compact-row>[data-caption],.item-infor,.form-button,.order-detail-button,.infor-tour-ele,.infor-member-ele){border-color:var(--edge)!important;color:var(--navy)}
+html[data-appearance=dark] .staff :is(.action__remove,.action__delete,.button-cancel){background:#472336;color:#ffb1bc;border-color:#69344f}
+html[data-appearance=dark] .staff .action__delete[data-link]{background:var(--faint);color:var(--navy);border-color:var(--edge)}
+html[data-appearance=dark] .staff .compact-row.locked{border-color:#ec748a!important}
+html[data-appearance=dark] .staff #nav-bar{background:#0b2237}
+html[data-appearance=dark] .guest #trips .tour-filter__option.active{background:#19548f;color:white}
+html[data-appearance=dark] .guest .header__button .button__link:first-child:hover{background:var(--ice)}
+html[data-appearance=dark] .guest input::placeholder,html[data-appearance=dark] .staff input::placeholder,html[data-appearance=dark] .access input::placeholder{color:#9db5c9}
+@media(max-width:620px){html[data-appearance=dark] .guest .landscape{background:linear-gradient(#164c7b 30%,transparent 70%),url(bay.svg) center bottom/auto 73% no-repeat}html[data-appearance=dark] .access .auth-art{background:linear-gradient(90deg,#0e3151 14%,transparent),url(bay.svg) center/cover}}
+
+@media(min-width:1000px){.staff #nav-header a{white-space:nowrap;font-size:21px;gap:6px}.staff #nav-header a svg{width:32px}}

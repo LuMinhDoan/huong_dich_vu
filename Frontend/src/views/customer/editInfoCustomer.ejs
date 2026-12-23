@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thông tin cá nhân · 3TV Tour</title>
+    <!-- Logo load -->
+    <link
+      rel="icon"
+      href="/assets/image/logo/logo-load.png"
+      type="image/icon type"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/grid.css" />
+    <link rel="stylesheet" href="/studio/checkout.css" />
+    <!-- Font -->
+    
+    
+    
+    <!-- Icon -->
+    <script
+      src="https://kit.fontawesome.com/7b9d660613.js"
+      crossorigin="anonymous"
+    ></script>
+
+  <link rel="stylesheet" href="/studio/themes.css">
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/travel.css">
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script></head>
+  <body class="guest" data-mode="sea" data-screen="editInfoCustomer">
+    <!-- Header -->
+    <%- include('../partials/headerCustomer')%>
+    <!-- End Header -->
+
+    <!-- Body content -->
+    <div class="customerInfo">
+      <div class="grid wide">
+        <div class="row">
+          <div class="col l-12">
+            <div class="customerInfo__container">
+              <h1 class="customerInfo__title">Thông tin cá nhân</h1>
+              <div class="customerInfo__content">
+                <div class="customerInfo__item">
+                  <label for="username">Họ và tên</label>
+                  <input
+                    type="text"
+                    id="username"
+                    placeholder="Nhập họ tên"
+                    value="<%= user.name %>"
+                  />
+                </div>
+                <div class="customerInfo__item">
+                  <label for="phonenumber">Điện thoại</label>
+                  <input
+                    type="text"
+                    id="phonenumber"
+                    placeholder="Nhập số điện thoại"
+                    value="<%= user.phone_number%>"
+                  />
+                </div>
+                <div class="customerInfo__item">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    placeholder="Nhập email"
+                    value="<%= user.email%>"
+                  />
+                </div>
+                <div class="customerInfo__item">
+                  <label for="address">Địa chỉ</label>
+                  <input
+                    type="text"
+                    id="address"
+                    placeholder="Nhập địa chỉ"
+                    value="<%= user.address%>"
+                  />
+                </div>
+              </div>
+              <div class="button-save-info" role="button" tabindex="0">
+                Lưu thay đổi
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <dialog id="profile-alert" aria-labelledby="profile-heading" aria-describedby="profile-message">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path /></svg>
+      <h2 id="profile-heading"></h2>
+      <p id="profile-message"></p>
+      <form method="dialog"><button type="submit" autofocus>Đóng</button></form>
+    </dialog>
+    <!-- Javascript -->
+    <%- include('../partials/baseScriptFE')%>
+    <script src="/js/components/headerLogin.js"></script>
+    <script src="/js/customer/editInfoCustomer.js"></script>
+  <script src="/js/logout.js"></script></body>
+</html>
+

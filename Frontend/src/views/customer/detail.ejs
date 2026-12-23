@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- link css -->
+    <link rel="stylesheet" href="/assets/css/home.css" />
+    
+    <link rel="stylesheet" href="/assets/css/grid.css" />
+    <!-- end link css -->
+    
+    <!-- Icon -->
+    <script
+      src="https://kit.fontawesome.com/7b9d660613.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Chi tiết tour · 3TV Tour</title>
+  
+<link rel="stylesheet" href="/studio/themes.css">
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/travel.css">
+<script src="/studio/tour-album/gallery.js"></script>
+<link rel="stylesheet" href="/studio/tour-album/gallery.css">
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script><link rel="stylesheet" href="/studio/quality.css"><script defer src="/studio/quality.js"></script><link rel="stylesheet" href="/studio/trip.css"></head>
+
+  <body class="guest" data-mode="sea" data-screen="detail">
+    <!-- Header -->
+    <%- include('../partials/headerCustomer')%>
+    <!-- End Header -->
+
+    <!-- Body Content -->
+    <main class="detailpage-main">
+      <div class="trip-nav">
+        <a href="/#trips"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg> Khám phá tour</a>
+        <button id="save-trip" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 7 0 12 6 17 0 27 4 21 12Z"/></svg> <span>Lưu tour</span></button>
+      </div>
+      <div class="tour-header"><h1></h1></div>
+      <section id="overview" aria-label="Thông tin chuyến đi">
+        <div class="overview-content">
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg><div><div class="overview-content-title">Điểm tham quan</div><p class="dtq">Đang tải…</p></div></div>
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3v6a4 4 0 0 0 8 0V3M8 3v18M20 21V3q-5 3-4 11h4"/></svg><div><div class="overview-content-title">Ẩm thực</div><p class="at">Đang tải…</p></div></div>
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 16V6q0-3 8-3t8 3v10q0 2-2 2H6q-2 0-2-2M4 11h16M8 14h.1m7.9 0h.1M7 18v3m10-3v3M4 7h16"/></svg><div><div class="overview-content-title">Phương tiện</div><p class="pt">Đang tải…</p></div></div>
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 21v-2a7 5 0 0 1 14 0v2M17 5q6 3 0 7m1 3q4 1 4 6"/></svg><div><div class="overview-content-title">Phù hợp với</div><p class="dt">Đang tải…</p></div></div>
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><div><div class="overview-content-title">Thời gian lý tưởng</div><p class="tg">Đang tải…</p></div></div>
+          <div class="overview-item"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h9l10 10-9 9L3 12ZM9 8a1 1 0 1 1-2 0 1 1 0 1 1 2 0"/></svg><div><div class="overview-content-title">Ưu đãi</div><p class="km">Đang tải…</p></div></div>
+        </div>
+      </section>
+      <div class="tour-detail-content">
+        <div class="img-main">
+          <img alt="Ảnh điểm đến">
+          <button id="expand-image" aria-label="Phóng to ảnh"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+        </div>
+        <aside class="booking-tour" aria-label="Đặt tour">
+          <div class="booking-head"><span>Giá từ</span><div class="tour-pice-pagecode">Mã tour <span>…</span></div></div>
+          <div class="pice"><p>Đang tải…</p></div>
+          <div class="route-info">Khởi hành từ <strong class="departure"></strong></div>
+          <div class="date-row"><label for="tourDate">Ngày khởi hành</label>
+            <button id="open-calendar" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3ZM3 10h18M8 3v4m8-4v4"/></svg> Xem lịch</button>
+          </div>
+          <select id="tourDate" class="tour-date"></select>
+          <div class="seat-row">Số ghế <strong id="tourSlot" aria-live="polite">—</strong></div>
+          <button class="order-tour" disabled type="button">Đặt tour</button>
+        </aside>
+      </div>
+      <dialog id="tour-info" aria-labelledby="calendar-title">
+        <header><h3 id="calendar-title">Lịch khởi hành</h3><button data-close aria-label="Đóng"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button></header>
+        <div class="calendar-container">
+                    <!-- Sidebar -->
+                    <div class="calendar-sidebar">
+                      <h3>Chọn tháng</h3>
+                      <ul id="monthList">
+                        danh sách tháng/năm
+                      </ul>
+                    </div>
+
+                    <!-- Calendar -->
+                    <div class="calendar">
+                      <!-- Header -->
+                      <div class="calendar-header">
+                        <button class="prev-month" aria-label="Tháng trước" id="prevMonth">❮</button>
+                        <h2 class="month-name" id="monthName">Tên tháng/năm</h2>
+                        <button class="next-month" aria-label="Tháng sau" id="nextMonth">❯</button>
+                      </div>
+
+                      <!-- Weekdays -->
+                      <div class="calendar-weekdays">
+                        <div>T2</div>
+                        <div>T3</div>
+                        <div>T4</div>
+                        <div>T5</div>
+                        <div>T6</div>
+                        <div class="weekend">T7</div>
+                        <div class="weekend">CN</div>
+                      </div>
+
+                      <!-- Days -->
+                      <div class="calendar-days" id="calendarDays"></div>
+            </div>
+          </div>
+        <div class="legend"><span>Có lịch khởi hành</span><span>Đang chọn</span></div>
+      </dialog>
+      <dialog id="photo-view" aria-label="Ảnh điểm đến"><button data-close aria-label="Đóng"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button><img alt="Ảnh điểm đến"></dialog>
+    </main>
+    <!-- End Body Content-->
+
+    <!-- Footer -->
+    <%- include('../partials/footerCustomer')%>
+    <!-- End Footer -->
+    <%- include('../partials/baseScriptFE')%>
+    <script src="/js/components/headerLogin.js"></script>
+    
+    <script defer src="/studio/explore.js"></script>
+    <script type="module" src="/js/detail.js"></script>
+    <script src="/js/logout.js"></script>
+  </body>
+</html>
+
+
+

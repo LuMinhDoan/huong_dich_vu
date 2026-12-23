@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <%- include('../partials/head') %>
+        <title>Phương tiện · 3TV Tour</title>
+        
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/admin.css">
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script></head>
+
+<body class="staff" data-mode="sea" data-screen="transport">
+    <div class="nav-bar-content">
+        <!-- Start menubar -->
+        <%- include('./menuBar.ejs') %>
+            <div class="transport__admin">
+                <h3 class="transport-title">Phương tiện</h3>
+                <div class="transport__admin--table">
+                    <div class="transport__admin--table--header">
+                        <div class="transport__admin--table--title">Mã phương tiện</div>
+                        <div class="transport__admin--table--title">Tên phương tiện</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <%- include('../partials/baseScript')%>
+        <script type="module" src="/js/transport.js"></script>
+<script src="/js/logout.js"></script></body>
+
+</html>
+

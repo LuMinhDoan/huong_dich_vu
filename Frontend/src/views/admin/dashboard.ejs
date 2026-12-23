@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thống kê tour · 3TV Tour</title>
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/admin.css">
+<link rel="stylesheet" href="/studio/appearance.css">
+<link rel="stylesheet" href="/studio/report.css">
+<script src="/studio/appearance.js"></script><script defer src="/studio/ui.js"></script>
+</head>
+<body class="staff" data-screen="dashboard">
+<div class="nav-bar-content">
+<%- include('./menuBar') %>
+<main class="report">
+<header class="report-head"><div><h1>Thống kê tour</h1><p id="rangeText" aria-live="polite">Đang tổng hợp đơn đặt tour…</p></div>
+<button id="export" disabled><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Xuất CSV</button></header>
+<form id="filters">
+<label>Thời gian<select id="period"><option value="today">Hôm nay</option><option value="week">7 ngày qua</option><option value="month">Tháng này</option><option value="last">Tháng trước</option><option value="quarter">Quý này</option><option value="year" selected>Năm nay</option><option value="custom">Tùy chỉnh</option></select></label>
+<label>Từ ngày<input type="date" id="from" required></label><label>Đến ngày<input type="date" id="until" required></label>
+<label>Chương trình tour<select id="tour"><option value="">Tất cả tour</option></select></label>
+<label>Nguồn dữ liệu<select id="source"><option value="all">Tất cả dữ liệu</option><option value="real">Đơn từ hệ thống</option><option value="sample">Đơn tham khảo</option></select></label>
+<button type="submit">Áp dụng</button>
+</form>
+<p id="message" role="status" hidden></p>
+<div id="results" hidden>
+<div id="metrics"></div>
+<div class="primary">
+<section><div class="section-head"><h2>Xu hướng đặt tour</h2><div id="switch"><button data-series="orders" aria-pressed="true">Đơn đặt</button><button data-series="value" aria-pressed="false">Doanh thu</button></div></div>
+<p id="trendText"></p><div class="plot"><canvas id="trend" role="img" aria-label="Số đơn và số đơn hoàn thành theo thời gian"></canvas></div></section>
+<section><h2>Trạng thái đơn</h2><p>Tỷ trọng trên tổng số đơn đặt</p><div id="ring"></div><div id="statuses"></div></section>
+</div>
+<div class="secondary">
+<section><h2>Tour nổi bật</h2><p>Top 5 theo số đơn hoàn thành</p><div id="leaders"></div></section>
+<section><h2>Khách hàng thân thiết</h2><p>Top 5 theo số đơn hoàn thành</p><div id="clients"></div></section>
+<section><h2>Khung giờ đặt tour</h2><p>Số đơn theo giờ Việt Nam</p><div id="heat"></div></section>
+</div>
+<div class="secondary">
+<section><h2>Phương tiện</h2><p>Lượt khách đã hoàn thành tour</p><div id="vehicles"></div></section>
+<section><h2>Điểm đến được yêu thích</h2><p>Top 5 theo số lượt khách đã đi</p><div id="places"></div></section>
+<section><h2>Danh mục hiện tại</h2><p id="catalogText"></p><div id="catalog"></div></section>
+</div>
+<div class="report-note">Đơn được tính theo ngày đặt. Doanh thu hoàn thành là tổng giá trị các đơn đã hoàn thành. Danh mục hiện tại hiển thị toàn hệ thống.</div>
+</div>
+</main></div>
+<script id="records" type="application/json"><%- JSON.stringify({rows:data.rows,inventory:data.inventory,customers:data.totalAccountCustomer}).replace(/</g,'\\u003c') %></script>
+<%- include('../partials/baseScript') %>
+<script src="/assets/vendor/chart.js/chart.umd.js"></script>
+<script src="/js/dashboard.js"></script><script src="/js/logout.js"></script>
+</body></html>

@@ -1,0 +1,45 @@
+body{background:#f2f6fa;color:#123250;font-family:"Segoe UI",sans-serif}
+#header{box-shadow:none}
+.discover{background:linear-gradient(105deg,#062c50 5%,#07578c 60%,#068687);color:white;padding:40px 0;position:relative;overflow:hidden}
+.discover:after{content:"";position:absolute;inset:0 0 0 45%;background:linear-gradient(135deg,#65dcda,#086699);clip-path:polygon(0 100%,25% 54%,32% 68%,55% 22%,68% 44%,86% 6%,100% 30%,100% 100%);opacity:.58}
+.discover .wide{position:relative;z-index:1}
+.discover h1{font-size:clamp(30px,4vw,48px);line-height:1.2;letter-spacing:-1px}
+.discover p,.empty{font-size:16px;line-height:1.5;margin:12px 0 20px}
+.discover a{display:inline-block;background:#ffdb88;color:#10324c;font-size:15px;font-weight:700;padding:13px 22px;border-radius:8px}
+#trips{padding:30px 0 60px}
+#trips .homepage__content{background:transparent}
+#trips .tour-filter__heading{display:flex;justify-content:space-between;line-height:34px}
+.reset,.empty a{color:#075ca2;text-decoration:underline;font-size:14px}
+#trips .tour-filter__form,#trips .tour-list__item,#trips .tour-list__sort-box,.empty{background:#fff;border:1px solid #dce6ef;border-radius:14px;box-shadow:0 5px 16px #16365008}
+#trips .tour-filter__option{padding:10px 3px}
+#trips .tour-filter__box{gap:8px}
+#trips .tour-filter__submit,#trips .tour-list__item-btn-detail{padding:13px 16px;font-size:14px;border-radius:9px}
+#trips .tour-list__item-heading{color:#103453}
+#trips .tour-list__item-price{color:#b93d17}
+#trips .tour-list__item-day{color:#00685b;background:#ecfaf6;border-color:#9bd6c8}
+#trips .tour-list__item-day:hover{background:#00685b;color:white}
+#trips .tour-list__item-info{min-width:0;padding:20px}
+#trips .tour-list__item-img{width:34%;min-width:0;background:#deebf3}
+#trips .tour-list__item--top{margin-bottom:22px}
+#trips .tour-list__heading{padding:0;line-height:1.4;border:0}
+.empty{padding:24px}
+@media(max-width:1023px){
+.grid.wide{width:92%}
+#trips .row{display:block;margin:0}
+#trips .col{display:block;max-width:100%;padding:0}
+#trips .tour-filter__form{margin-bottom:24px}
+#trips .tour-list__heading,#trips .tour-list__item--bottom{flex-wrap:wrap;gap:12px}
+#trips .tour-list__sort-box{min-width:0}
+#trips .tour-list__sort>span{margin-right:8px}
+#header .header__logo{width:110px;height:44px}
+#header .button__link{font-size:12px;padding:8px;margin-left:2px;text-transform:none}
+}
+@media(max-width:760px){
+#trips .tour-list__item{display:block}
+#trips .tour-list__item-img{width:100%;height:190px}
+#trips .tour-list__item-box{display:flex;flex-direction:column}
+#trips .tour-list__item-col{flex-wrap:wrap;row-gap:6px}
+#trips .tour-list__item-day-container,#trips .tour-list__item-startDay{max-width:100%;min-width:0}
+#trips .tour-list__item-info{padding:14px}
+.discover{padding:26px 0}
+}

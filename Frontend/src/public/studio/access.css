@@ -1,0 +1,36 @@
+.access{font-size:16px;line-height:1.5}
+.access :is(h1,p,h2){margin:0}
+.container-left{display:grid;grid-template-columns:52% 48%;min-height:100dvh;background:white}
+.auth-art{display:flex;flex-direction:column;gap:clamp(40px,9vh,120px);padding:7vh 5vw;background:linear-gradient(#daf5ff 0%,#daf5ff 32%,transparent 64%),url(bay.svg) 63% bottom/auto 64% no-repeat,#daf5ff}
+.auth-art h1{font-size:clamp(42px,4.8vw,86px);line-height:1.06;letter-spacing:-.05em}
+.auth-art a,.logo-link,.reghead a:first-child{display:inline-flex;gap:8px;align-items:center;color:var(--navy);font-size:27px;font-weight:800;letter-spacing:-1px}
+.access svg{color:var(--ocean)}
+.container-right,.reset-password{display:flex;flex-direction:column;justify-content:center;width:min(410px,84%);margin:auto;padding:40px 0}
+.reset-password,.logo{display:none}
+.access .login-title,.access .title-form{font-size:34px;line-height:1.2;font-weight:730;letter-spacing:-1.2px;margin-bottom:28px}
+.form-value{display:grid;gap:19px}
+.lb-content{display:inline-block;font-weight:600;font-size:14px;margin-bottom:7px}
+.ip-cen{width:100%;min-width:0;border:1px solid #cbdce9;padding:13px 14px;border-radius:11px;font-size:16px;color:var(--navy);background:white}
+.ip-cen:focus{border-color:var(--ocean);outline:3px solid var(--ice)}
+.password-wrapper{position:relative}
+.password-wrapper input{padding-right:45px}
+.toggle-password{position:absolute;right:13px;top:50%;transform:translateY(-50%);cursor:pointer;color:var(--muted);font-size:21px}
+.toggle-password:not(:defined){width:20px;height:14px;border:2px solid;border-radius:55%;background:radial-gradient(circle,currentColor 3px,transparent 4px)}
+.inputcheck,.reset-password-button,.input-remember{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.input-remember input{accent-color:var(--ocean);width:16px;height:16px;margin:0}
+.access button{border:0;border-radius:11px;padding:14px;background:var(--ocean);font-size:16px;font-weight:650;color:white;flex:1}
+.access :is(.btn-back,.btn-change-password-back){background:var(--ice);color:var(--navy)}
+.btn-signin{text-align:center;font-size:15px}
+.access a{font-weight:650}
+.reghead{padding:18px 6vw;display:flex;justify-content:space-between;align-items:center;background:white}
+.access[data-screen=register]{min-height:100vh;background:linear-gradient(#e0f6fc 0%,#e0f6fcdd 16%,#e0f6fc00 60%),url(bay.svg) center bottom/cover fixed}
+.form-content{margin:4vh auto;padding:32px 38px;width:min(850px,92%);background:white;border-radius:22px;box-shadow:var(--shadow)}
+.form-content .form-value{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 22px}
+.form-content button{align-self:end;min-height:47px}
+@media(max-width:750px){
+.container-left{display:block}.auth-art{padding:26px 7%;height:195px;gap:20px;background:linear-gradient(90deg,#dff5fc 25%,transparent 75%),url(bay.svg) right center/auto 100%}
+.auth-art h1{font-size:30px}.container-right,.reset-password{padding:32px 0}
+.form-content .form-value{grid-template-columns:1fr}.form-content{padding:25px 20px}
+.access .login-title,.access .title-form{font-size:28px}
+}
+@media(max-width:750px){.auth-art{background:linear-gradient(90deg,#dff5fc 28%,#dff5fcdb 49%,transparent 77%),url(bay.svg) 24% 60%/cover}}

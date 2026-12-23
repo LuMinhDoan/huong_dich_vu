@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khám phá tour · 3TV Tour</title>
+    <!-- Logo load -->
+    <link
+      rel="icon"
+      href="/assets/image/logo/logo-load.png"
+      type="image/icon type"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/grid.css" />
+    <link rel="stylesheet" href="/assets/css/home.css" />
+    <!-- Font -->
+    
+    
+    
+    <!-- Icon -->
+    <script
+      async src="https://kit.fontawesome.com/7b9d660613.js"
+      crossorigin="anonymous"
+    ></script>
+  <link rel="stylesheet" href="/studio/themes.css"><link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/travel.css">
+<script src="/studio/tour-album/gallery.js"></script>
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script><link rel="stylesheet" href="/studio/quality.css"><script defer src="/studio/quality.js"></script><link rel="stylesheet" href="/studio/finder.css"></head>
+  <body class="guest" data-mode="sea" data-screen="home">
+    <link rel="stylesheet" href="/studio/explore.css">
+    <script defer src="/studio/explore.js"></script>
+    <!-- Header -->
+    <%- include('../partials/headerCustomer')%>
+    <!-- End Header -->
+    <!-- Body content -->
+    <section class="cover">
+      <div class="landscape"></div>
+      <div class="wrap copy">
+        <h1 class="sea">Hẹn nhau<br>giữa biển xanh</h1>
+        <p class="sea">Từ vịnh Hạ Long đến những hòn đảo xa.</p>
+      </div>
+    </section>
+    <div class="wrap searchbar" id="searchpanel">
+      <div id="from"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg></div>
+      <div id="to"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div id="when"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 15h2m4 0h2"/></svg></div>
+      <button id="searchTour"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Tìm tour</button>
+    </div>
+    <div class="homepage" id="trips">
+      <div class="reef" aria-hidden="true"><div></div><div></div></div>
+      <div class="grid wide homepage__content">
+        <div class="row">
+          <div class="col l-3">
+            <div class="tour-filter">
+              <div class="tour-filter__heading"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h8m6 0h4"/><circle cx="10" cy="7" r="3"/><circle cx="14" cy="17" r="3"/></svg>Bộ lọc <a class="reset" href="/" aria-label="Đặt lại bộ lọc"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg>Đặt lại</a></div>
+              <div class="tour-filter__form">
+                <h5 class="tour-filter__title">Ngân sách</h5>
+                <ul class="tour-filter__box">
+                  <li
+                    class="tour-filter__option budget"
+                    data-minBudget="0"
+                    data-maxBudget="5000000"
+                  >
+                    Dưới 5 triệu
+                  </li>
+                  <li
+                    class="tour-filter__option budget"
+                    data-minBudget="5000000"
+                    data-maxBudget="10000000"
+                  >
+                    Từ 5 - 10 triệu
+                  </li>
+                  <li
+                    class="tour-filter__option budget"
+                    data-minBudget="10000000"
+                    data-maxBudget="20000000"
+                  >
+                    Từ 10 - 20 triệu
+                  </li>
+                  <li
+                    class="tour-filter__option budget"
+                    data-minBudget="20000000"
+                  >
+                    Trên 20 triệu
+                  </li>
+                </ul>
+                <h5 class="tour-filter__title">Điểm khởi hành:</h5>
+                <div class="tour-filter__box-input province departure-point">
+                  <span class="tour-filter__box-text" data-value=""
+                    >Tất cả</span
+                  >
+                  <span class="icon">
+                    <i class="fa-solid fa-chevron-up"></i>
+                  </span>
+                  <ul class="tour-filter__option-box">
+                    <li data-slug="" class="tour-filter__option-item active">
+                      Tất cả
+                    </li>
+                  </ul>
+                </div>
+                <h5 class="tour-filter__title">Điểm đến:</h5>
+                <div class="tour-filter__box-input province destination">
+                  <span data-value="" class="tour-filter__box-text"
+                    >Tất cả</span
+                  >
+                  <span class="icon">
+                    <i class="fa-solid fa-chevron-up"></i>
+                  </span>
+                  <ul class="tour-filter__option-box">
+                    <li data-slug="" class="tour-filter__option-item active">
+                      Tất cả
+                    </li>
+                  </ul>
+                </div>
+                <h5 class="tour-filter__title">Ngày đi:</h5>
+                <div class="tour-filter__box-input">
+                  <!-- <span>T7, 20 tháng 12</span> -->
+                  <input
+                    type="date"
+                    name="startDate"
+                    class="tour-filter__input-date"
+                  />
+                </div>
+                <h5 class="tour-filter__title">Dòng tour</h5>
+                <ul class="tour-filter__box">
+                  <li class="tour-filter__option type" data-id="4">Cao cấp</li>
+                  <li class="tour-filter__option type" data-id="3">
+                    Tiêu chuẩn
+                  </li>
+                  <li class="tour-filter__option type" data-id="1">
+                    Tiết kiệm
+                  </li>
+                  <li class="tour-filter__option type" data-id="2">Giá tốt</li>
+                </ul>
+                <h5 class="tour-filter__title">Phương tiện</h5>
+                <ul class="tour-filter__box">
+                  <li class="tour-filter__option transport" data-id="1">Xe</li>
+                  <li class="tour-filter__option transport" data-id="2">
+                    Máy bay
+                  </li>
+                </ul>
+                <button class="tour-filter__submit">Áp dụng</button>
+              </div>
+            </div>
+          </div>
+          <div class="col l-9">
+            <div class="tour-list">
+              <div class="tour-list__heading">
+                <p aria-live="polite" class="tour-list__text">
+                  Tour phù hợp <span>…</span>
+                </p>
+                <div class="tour-list__sort">
+                  <div class="tour-list__sort-box" aria-label="Sắp xếp tour">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 20V4L3 8m4-4 4 4m6-4v16l4-4m-4 4-4-4"/></svg>
+                    <span
+                      class="tour-list__sort-box-text"
+                      data-value="price,asc"
+                      >Giá từ thấp đến cao</span
+                    >
+                    <span class="icon">
+                      <i class="fa-solid fa-chevron-up"></i>
+                    </span>
+                    <ul class="tour-list__box-option">
+                      <li class="tour-list__box-item">
+                        <a
+                          data-value="price,asc"
+                          href="#"
+                          class="tour-list__box-link active"
+                          >Giá từ thấp đến cao</a
+                        >
+                      </li>
+                      <li class="tour-list__box-item">
+                        <a
+                          data-value="price,desc"
+                          href="#"
+                          class="tour-list__box-link"
+                          >Giá từ cao đến thấp</a
+                        >
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="tour-list__item-container"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End body content -->
+    <button type="button" class="button-top" aria-label="Về đầu trang">
+      <span class="button-top__item" aria-hidden="true"></span>
+    </button>
+    <!-- Footer -->
+    <%- include('../partials/footerCustomer')%>
+    <!-- End Footer -->
+    <!-- Javascript -->
+    <%- include('../partials/baseScriptFE')%>
+    <script src="/js/components/headerLogin.js"></script>
+    <script src="/studio/search.js"></script><script src="/js/home.js"></script>
+    <script src="/js/components/buttonToTop.js"></script>
+    <script src="/js/logout.js"></script>
+  </body>
+</html>
+
+
+
+
+

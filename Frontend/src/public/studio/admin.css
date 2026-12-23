@@ -1,0 +1,128 @@
+.staff{--rail:226px;--blue:#0864c5;min-height:100vh;height:auto;overflow:auto;font:15px/1.5 "Segoe UI",Arial,sans-serif;background:var(--canvas);color:var(--navy)}
+.staff :is(h1,h2,h3,h4,h5,h6,p,ul,button,input,select,textarea,div){font-family:inherit}
+.staff *{box-sizing:border-box}
+.staff :is(.nav-bar-content,.tour-crud,.voucher-crud){display:block;width:auto;min-height:100vh;height:auto;padding:32px clamp(20px,3vw,52px) 50px calc(var(--rail) + clamp(20px,3vw,52px));margin:0;background:none;overflow:visible}
+#nav-bar{position:fixed;inset:0 auto 0 0;display:flex;flex-direction:column;width:var(--rail);background:linear-gradient(#0d3053 70%,#0d3053de),url(bay.svg) center bottom/auto 200px no-repeat,#0d3053;color:white;z-index:80;padding:0 14px;overflow:auto}
+#nav-header{display:flex;align-items:center;padding:26px 10px;border-bottom:1px solid #ffffff24;margin:0 0 24px}
+#nav-header a{color:white;display:flex;align-items:center;gap:9px;font-size:24px;font-weight:800;letter-spacing:-1px}
+#nav-header svg{color:#6ad8ff}
+#nav-content{display:grid;gap:7px}
+#nav-content .nav-button{padding:14px;cursor:pointer;color:#d9e8f7;display:flex;gap:12px;align-items:center;border-radius:12px;font-weight:560;font-size:15px}
+#nav-content .nav-button:hover{background:#ffffff15}
+#nav-content .nav-button.checked{background:#136ec7;color:white;font-weight:700}
+#nav-footer{margin-top:auto;padding:25px 10px}
+#nav-footer-heading{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+#nav-footer-avatar img{width:32px;height:32px;border-radius:50%;object-fit:cover;background:white}
+#nav-footer a{color:white;font-size:15px}
+#nav-footer button,.nav-toggle{background:#ffffff15;color:white;border:1px solid #ffffff45;border-radius:10px;padding:10px 14px;width:100%;font-size:14px}
+.nav-toggle{display:none}
+.staff :is(.voucher__admin,.user__admin,.order-admin,.transport__admin,.order-detail,#main,#addTourForm,#addVoucherForm){display:block;margin:0 auto;padding:0;width:100%;min-width:0;max-width:1600px;height:auto;overflow:visible;position:static;transform:none;background:transparent;border:0;box-shadow:none}
+.staff :is(h1,.pagetitle h1,.order-detail-title,.transport-title,.voucher-crud-title,#addTourForm h1){font-size:clamp(25px,2.3vw,34px);line-height:1.25;color:var(--navy);font-weight:740;text-align:left;letter-spacing:-.85px;margin:0 0 26px;padding:0;text-transform:none}
+.staff :is(.user__admin--overview,.voucher__admin--overview,.order-admin-overview){display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px;margin:0 0 24px;width:100%;height:auto;padding:0;background:none;box-shadow:none}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding){display:flex;flex-direction:column;align-items:start;justify-content:center;gap:9px;min-height:118px;height:auto;width:auto;position:relative;background:white;padding:18px;border-radius:16px;border:1px solid var(--edge);box-shadow:var(--shadow);margin:0}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding)>div{display:flex;gap:9px;align-items:center;justify-content:space-between;width:100%;font-size:15px;font-weight:550;height:auto;margin:0;padding:0;color:inherit}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding)>div:first-child>div{background:none;color:inherit;font-size:15px;width:auto;height:auto;padding:0}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding)>div:last-child{font-size:30px;font-weight:700;line-height:1.25;min-height:37px}
+.staff :is(.voucher__admin--function,.user__admin--function,.action__search,.box__action--button,.order-detail-button,.form-button){display:flex;flex-flow:row wrap;align-items:center;gap:9px;width:auto;height:auto;padding:0;margin:0;background:none;box-shadow:none}
+.staff :is(.voucher__admin--function,.user__admin--function){margin-bottom:16px;justify-content:space-between}
+.staff :is(.action__search--title,.box__action--title){display:none}
+.staff :is(.action__button,.form-button button,.order-detail-button button,.table-data-view,.pagination button,.button--page button){border:1px solid #cadbea;background:white;color:var(--navy);font-size:14px;line-height:1.3;font-weight:600;width:auto;height:auto;min-height:40px;margin:0;padding:10px 15px;border-radius:10px;box-shadow:none;cursor:pointer}
+.staff :is(.action__add,.form-button .form-button-submit,.order-detail-button .button-submit,.pagination button.active){background:var(--blue);color:white;border-color:var(--blue)}
+.staff :is(.action__remove,.action__delete,.order-detail-button .button-cancel){color:#ae2943;border-color:#eec7d0;background:#fff5f7}
+.staff :is(.pagination,.button--page){display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:14px auto;height:auto;padding:0;color:var(--navy)}
+.staff :is(.action__search--text,.crudFrom input,.crudFrom select,.crudFrom textarea,.crud-voucher-form input,.crud-voucher-form select){display:block;background:white;border:1px solid #c7d9eb;border-radius:10px;height:auto;min-height:44px;padding:11px 13px;font-size:15px;width:100%;min-width:0;max-width:100%;color:var(--navy);margin:0;line-height:1.4;box-shadow:none}
+.staff .action__search--text{width:min(300px,100%)}
+.staff input[readonly]{background:#f3f6fa;color:var(--muted)}
+.staff :is(.user__admin--table,.voucher__admin--table,.tour__admin--table,.transport__admin--table,.order-admin-table,.infor-tour,.infor-member){display:block;overflow:auto;max-width:100%;width:100%;border:1px solid var(--edge);border-radius:16px;background:var(--surface,#fff);box-shadow:var(--shadow);padding:0;height:auto;max-height:none;margin:0}
+.staff{--cols:44px .7fr 1.35fr 1fr 1.45fr 1fr 1.6fr;--tw:930px}
+.staff[data-screen=tour]{--cols:40px 1fr 2.2fr 1fr 1fr 1.15fr 1fr 1fr .9fr;--tw:1050px}
+.staff[data-screen=voucher]{--cols:42px .65fr 1.2fr 1fr 1fr 1.2fr 1.2fr}
+.staff[data-screen=transport]{--cols:1fr 2fr;--tw:380px}
+.staff[data-screen=tourCalendar]{--cols:44px 1fr 1.4fr 1fr 1.2fr;--tw:650px}
+.staff[data-screen=order]{--cols:1fr 1fr 1fr 1.2fr 1.2fr 1fr;--tw:730px}
+.staff :is([class$="__admin--table--body"],.table-row-data){display:block;min-width:var(--tw);width:100%;height:auto;max-height:none;padding:0;margin:0;overflow:visible}
+.staff :is([class*="__admin--table--row"],[class$="__admin--table--header"],.table-header,.table-row){display:grid;grid-template-columns:var(--cols);min-width:var(--tw);width:100%;align-items:center;gap:0;border:0;border-bottom:1px solid #e8eff6;min-height:60px;height:auto;max-height:none;background:white;padding:0 8px;margin:0;border-radius:0}
+.staff :is([class$="__admin--table--header"],.table-header){background:#e6f1fb;min-height:50px;font-weight:650}
+.staff :is([class*="__admin--table--data"],[class$="__admin--table--title"],.table-data,.table-header-data){display:block;border:0;padding:12px 8px;height:auto;max-height:none;width:auto;max-width:none;min-width:0;font-size:14px;line-height:1.45;white-space:normal;overflow-wrap:anywhere;text-align:left;color:var(--navy);background:none}
+.staff :is([class*="__admin--table--row"],.table-row):is(:hover,:has(input:checked)){background:#f0f8ff}
+.staff .user__admin--table--row.locked{background:#fff0f3;color:#ae2943}
+.staff input[type=radio]{width:17px;height:17px;accent-color:var(--blue)}
+.staff [class*="__admin--table--data"] img,.staff .list-tour-data img{width:82px;height:54px;border-radius:8px;object-fit:cover}
+.staff :is(.crudFrom,.crud-voucher-form){padding:28px;border:1px solid var(--edge);border-radius:18px;box-shadow:var(--shadow);background:white;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;max-width:1020px;width:100%;margin:0;height:auto}
+.staff :is(.lable_input,.form-label-value){display:block;padding:0;width:100%;min-width:0;height:auto;margin:0}
+.staff :is(.from_lable,.form-label){display:block;width:auto;padding:0;margin:0 0 7px;font-weight:600;color:var(--navy);font-size:14px;text-align:left}
+.staff .form-button{grid-column:1/-1;justify-content:flex-end;padding-top:20px;border-top:1px solid var(--edge)}
+.staff .form-button button{min-width:108px}
+.staff .order-detail-infor{width:100%;padding:22px;border:1px solid var(--edge);border-radius:18px;background:white;overflow:auto}
+.staff .item-infor{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:15px;margin:12px 0}
+.staff .item-infor-value{font-weight:650}
+.staff :is(.infor-tour,.infor-member){margin:16px 0}
+.staff :is(.infor-tour-header,.infor-tour-data,.infor-member-header,.infor-member-data){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(110px,1fr);width:100%;height:auto;min-width:740px;align-items:center;gap:0;border:0}
+.staff :is(.infor-tour,.infor-member)>div>div{width:auto;height:auto;font-size:14px;overflow-wrap:anywhere;padding:10px;border:0}
+.staff :is(.infor-tour-header,.infor-member-header){background:var(--ice);font-weight:650}
+.staff .order-detail-button{justify-content:flex-end;margin-top:20px}
+.staff #main .col-lg-8{width:100%}
+.staff #main .card{border:1px solid var(--edge);border-radius:18px;box-shadow:var(--shadow);margin-bottom:22px;min-width:0}
+.staff #main .card-title{color:var(--navy);font-size:17px;font-weight:650;line-height:1.35}
+.staff #main .info-card h6{font-size:clamp(19px,1.8vw,30px);overflow-wrap:anywhere;color:var(--navy)}
+.staff #main .card-body{min-width:0;overflow-x:auto}
+.staff #main .card-body:has(.dropdown-menu){overflow:visible}
+.staff #main .card-icon{height:46px;width:46px;flex-shrink:0;font-size:22px;color:var(--blue);background:var(--ice)}
+.staff #main .card-body canvas{max-width:100%}
+.staff #main .chart-customer-tour__container{display:flex;gap:18px;flex-wrap:wrap}
+.staff #main .chart-customer-tour__item{flex:1 1 260px;min-width:0}
+.staff #main table{min-width:620px}
+@media(min-width:1150px){.staff #main .col-xxl-4{width:33.333%}}
+@media(max-width:950px){
+.staff{--rail:0px}
+.staff :is(.nav-bar-content,.tour-crud,.voucher-crud){padding:88px 16px 32px}
+#nav-bar{width:100%;height:auto;max-height:100dvh;bottom:auto;padding:0 16px}
+#nav-header{padding:12px 0;margin:0;justify-content:space-between;border:0}
+#nav-header a{font-size:21px}
+.nav-toggle{display:block;width:auto}
+.staff:not(.menu-open) :is(#nav-content,#nav-footer){display:none}
+#nav-content{padding-top:12px}
+#nav-footer{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+#nav-footer-heading{margin:0}
+}
+@media(max-width:650px){
+.staff :is(.crudFrom,.crud-voucher-form){grid-template-columns:1fr;padding:18px;gap:16px}
+.staff :is(.user__admin--overview,.voucher__admin--overview,.order-admin-overview){grid-template-columns:1fr 1fr;gap:10px}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding){min-height:100px;padding:12px}
+.staff .action__search,.staff .action__search--text{width:100%}
+.staff .action__button{padding:10px 12px}
+.staff .order-detail-infor{padding:12px}
+}
+.staff .order__admin--function{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between;width:100%;height:auto;margin-bottom:18px}
+.staff .pagination .page-number-active{background:var(--blue);color:white}
+.staff .pagination .disabled{opacity:.55}
+.staff .action__delete[data-link="/tour/calendar"]{background:white;border-color:#cadbea;color:var(--navy)}
+.staff .infor-tour-header,.staff .infor-tour-data{min-width:1060px}
+.staff #main .card-body:has(canvas){overflow:visible}
+.staff #main .card-body .datatable:empty{display:none}
+.staff .nav-button svg{pointer-events:none}
+.staff .order-detail-infor:empty:before,.staff [class$="__admin--table--body"]:empty:before{content:"Đang tải dữ liệu…";display:block;padding:18px;color:var(--muted)}
+.staff :is(.user__admin--report,.voucher__admin--report,.overview-pendding)>div:last-child:empty:before{content:"—"}
+@media(max-width:720px){
+.staff .compact-list{background:none;border:none;box-shadow:none;overflow:visible}
+.staff .compact-list :is([class$="__admin--table--header"],.table-header,.infor-tour-header,.infor-member-header){display:none}
+.staff .compact-list :is([class$="__admin--table--body"],.table-row-data){min-width:0}
+.staff .compact-list .compact-row{display:grid;grid-template-columns:1fr;min-width:0;padding:12px 16px;border-radius:16px;border:1px solid var(--edge);margin-bottom:12px;background:white}
+.staff .compact-list .compact-row:has(:checked){border-color:var(--ocean);background:#eff8ff}
+.staff .compact-list .compact-row>[data-caption]{display:grid;grid-template-columns:34% minmax(0,1fr);gap:12px;padding:8px 0;align-items:center;text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #eaf1f8}
+.staff .compact-row>[data-caption]:before{content:attr(data-caption);font-size:13px;font-weight:600;color:var(--muted)}
+.staff .compact-row>[data-caption]:last-child{border:0}
+.staff .compact-list .compact-row.locked{border-color:#dfa2ad;background:#fff6f7}
+}
+.staff .transport__admin--row{display:grid;grid-template-columns:var(--cols);padding:12px 16px;border-bottom:1px solid var(--edge)}
+.staff .voucher__admin--table--rows--disable{background:#f8f9fc}
+.staff .voucher__admin--table--rows--disable .voucher__admin--table--data{color:#687582}
+.staff .voucher__admin--table--rows--disable .voucher__admin--table--data:nth-child(3):after{content:'Không hoạt động';display:block;font-size:12px;color:#a33949}
+.staff .page-item{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.staff .action__search{max-width:100%}
+.staff .pagination .disabled{cursor:default}
+.staff .box__action--button i{color:inherit!important}
+.staff :is(.infor-tour,.infor-member) img{object-fit:cover;border-radius:8px;max-height:90px}
+.staff .form-button button:disabled{opacity:.55}
+.staff .action__button:focus-visible,.staff .form-button button:focus-visible{outline:3px solid #3894ee}
+@media(max-width:720px){.staff .compact-list .compact-row>[data-caption]{display:grid!important}.staff .compact-list:has(.transport__admin--table--header) .transport__admin--table--header{display:grid;min-width:0}.staff[data-screen=transport]{--tw:0px}}

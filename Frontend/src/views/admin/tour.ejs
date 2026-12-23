@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <title>Quản lý tour · 3TV Tour</title>
+  
+  <%- include('../partials/head') %>
+<link rel="stylesheet" href="/studio/blue.css">
+<link rel="stylesheet" href="/studio/admin.css">
+<script defer src="/studio/ui.js"></script>
+<link rel="stylesheet" href="/studio/appearance.css"><script src="/studio/appearance.js"></script></head>
+
+<body class="staff" data-mode="sea" data-screen="tour">
+  <div class="nav-bar-content">
+    <!-- Start menubar -->
+    <%- include('./menuBar.ejs') %>
+      <div class="voucher__admin">
+<h1>Quản lý tour</h1>
+        <div class='voucher__admin--overview'>
+          <div class='voucher__admin--report'>
+            <div class='voucher__admin--report--title'>Tổng số Tour</div>
+            <div class='voucher__admin--report--value total-tour'></div>
+          </div>
+          <div class='voucher__admin--report'>
+            <div class='voucher__admin--report--title'>Tiết Kiệm</div>
+            <div class='voucher__admin--report--value total-tk'></div>
+          </div>
+          <div class='voucher__admin--report'>
+            <div class='voucher__admin--report--title'>Tiêu Chuẩn</div>
+            <div class='voucher__admin--report--value total-tc'></div>
+          </div>
+          <div class='voucher__admin--report'>
+            <div class='voucher__admin--report--title'>Giá Tốt</div>
+            <div class='voucher__admin--report--value total-gt'></div>
+          </div>
+          <div class='voucher__admin--report'>
+            <div class='voucher__admin--report--title'>Cao Cấp</div>
+            <div class='voucher__admin--report--value total-cc'></div>
+          </div>
+          
+        </div>
+        <div class='voucher__admin--function'>
+          <div class='action__search'>
+            <span class='action__search--title'>Tìm kiếm</span>
+            <input class='action__search--text' placeholder='Nhập mã tour cần tìm' />
+          </div>
+          <div class='box__action--button'>
+            <span class='box__action--title' >Hành động</span>
+            <button class='action__button action__add' data-link="/tour/add">
+               Thêm mới
+            </button>
+            <button class='action__button action__lock' data-link="/tour/modify">
+               Sửa
+            </button>
+            <button class='action__button action__adddetail' data-link="/tour/detail">
+               Cập nhật chi tiết
+            </button>
+            <button class='action__button action__delete' data-link="/tour/calendar">
+               Cập nhật lịch
+            </button>
+            <button class='action__button action__remove'>
+               Xóa
+            </button>
+          </div>
+        </div>
+        <div class="voucher__admin--table">
+          <div class="voucher__admin--table--header">
+            <div class="voucher__admin--table--title"></div>
+            <div class="voucher__admin--table--title">Mã Tour</div>
+            <div class="voucher__admin--table--title">Tên tour</div>
+            <div class="voucher__admin--table--title">Hình Ảnh</div>
+            <div class="voucher__admin--table--title">Giá tour</div>
+            <div class="voucher__admin--table--title">Điểm khởi hành</div>
+            <div class="voucher__admin--table--title">Điểm đến</div>
+            <div class="voucher__admin--table--title">Phương tiện</div>
+            <div class="voucher__admin--table--title">Loại tour</div>
+
+          </div>
+          <div class='voucher__admin--table--body'>
+          </div>
+          <div class="button--page">
+            <button class="prev">Trang trước</button>
+            <div class="numberPage"></div>
+            <button class="next">Trang sau</button>
+          </div>
+        </div>
+      </div>
+  </div>
+  <%- include('../partials/baseScript')%>
+    </div>
+    
+    <script type="module" src="/js/tour.js"></script>
+<script src="/js/logout.js"></script></body>
+
+</html>
+
