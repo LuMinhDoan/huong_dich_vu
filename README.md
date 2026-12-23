@@ -36,10 +36,14 @@ Nếu dùng MySQL có sẵn, bỏ qua bước Compose và cấu hình DB_HOST, D
 
 ```powershell
 npm --prefix Frontend test
+npm --prefix Frontend audit
+npm --prefix Frontend audit --omit=dev
 mvn -f Backend/pom.xml test
 docker compose --env-file Frontend/.env ps
 Invoke-RestMethod http://localhost:8080/api/v1/tours/total
 ```
+
+Lệnh audit đầu kiểm tra toàn bộ phụ thuộc. Lệnh sau chỉ kiểm tra các gói dùng khi chạy ứng dụng. Khi nâng Sequelize, nodemon hoặc Sequelize CLI, hãy rà soát các phiên bản ghim trong mục overrides của Frontend/package.json và chạy lại npm --prefix Frontend ci.
 
 Bài kiểm tra Node đối chiếu mã tour, album, tệp JPEG và các bảng riêng tư trong SQL. Maven kiểm tra biên dịch, hiện chưa có unit test Java. Xem [nguồn ảnh](Frontend/src/public/studio/tour-album/credits.html). Một số ảnh tải từ Wikimedia cần kết nối mạng.
 
